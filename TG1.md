@@ -15,11 +15,14 @@ Use o canvas para gerenciamento de projetos para resumir a demanda (não se preo
 
 1. Dificuldades com mobilidade urbana, especialmente em horários de pico, quando você tem alguma reunião ou agendamento em um local diferente, para que o usuário não chegue atrasado ao compromisso.
 2. Muitas pessoas podem ter um apontamento agendado especialmente em horários de pico. Cidades como São Paulo e Rio de Janeiro podem se tornar caóticas com o fluxo intenso de pessoas se locomovendo pela cidade, de modo que pode acabar atrasando.
-3. Um software que irá integrar o seu calendário pessoal com aplicativos de mobilidade urbana, por exemplo o Waze, ou Moovit, de modo que o software te avise a hora que precisa sair, com a opção de transporte desejada, para que chegue no local a tempo.
+3. Um software que irá integrar o seu calendário pessoal com aplicativos de mobilidade urbana, por exemplo o Waze, ou Moovit, e conexão com o despertador, de modo que o software te avise a hora que precisa sair, com a opção de transporte desejada, para que chegue no local a tempo.
 4. População de grandes cidades.
-5. > * Parceria com grandes empresas de modo que envolva ainda mais usuários e uso de tecnologias específicas desses aplicativos, como cálculo de rota.
+5. 
+> * Parceria com grandes empresas de modo que envolva ainda mais usuários e uso de tecnologias específicas desses aplicativos, como cálculo de rota.
 > * Desenvolvimento do software, que inclui: Design, código, compatibilidade e conexões externas.
 > * Testes.
 > * Lançamento.
 > * Manutenção e atualizações.
-6.
+6. Gestor de parcerias externas, programadores, marketing.
+7. Garantir o melhor horário de saída do usuário.
+8. O principal risco é o Software falhar no aviso de horário de saída ao usuário.
