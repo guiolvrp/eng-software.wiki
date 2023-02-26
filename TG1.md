@@ -17,10 +17,9 @@ Use o canvas para gerenciamento de projetos para resumir a demanda (não se preo
 2. Muitas pessoas podem ter um apontamento agendado especialmente em horários de pico. Cidades como São Paulo e Rio de Janeiro podem se tornar caóticas com o fluxo intenso de pessoas se locomovendo pela cidade, de modo que pode acabar atrasando.
 3. Um software que irá integrar o seu calendário pessoal com aplicativos de mobilidade urbana, por exemplo o Waze, ou Moovit, de modo que o software te avise a hora que precisa sair, com a opção de transporte desejada, para que chegue no local a tempo.
 4. População de grandes cidades.
-5. 
-* Parceria com grandes empresas de modo que envolva ainda mais usuários e uso de tecnologias específicas desses aplicativos, como cálculo de rota.
-* Desenvolvimento do software, que inclui: Design, código, compatibilidade e conexões externas.
-* Testes.
-* Lançamento.
-* Manutenção e atualizações.
+5. > * Parceria com grandes empresas de modo que envolva ainda mais usuários e uso de tecnologias específicas desses aplicativos, como cálculo de rota.
+> * Desenvolvimento do software, que inclui: Design, código, compatibilidade e conexões externas.
+> * Testes.
+> * Lançamento.
+> * Manutenção e atualizações.
 6.
