@@ -17,17 +17,17 @@
 
   Fluxo principal:  
 
-  O usuário inicia o aplicativo e seleciona a opção para planejar uma viagem para um compromisso.  
-  O aplicativo exibe a lista de compromissos cadastrados no calendário do usuário.  
+  O usuário inicia o software e seleciona a opção para planejar uma viagem para um compromisso.  
+  O software exibe a lista de compromissos cadastrados no calendário do usuário.  
   O usuário escolhe a reunião agendada 1 hora mais cedo do que seu horário normal de entrada no trabalho para a qual deseja planejar uma viagem.  
-  O aplicativo solicita que o usuário selecione o meio de transporte desejado.  
+  O software solicita que o usuário selecione o meio de transporte desejado.  
   O usuário seleciona o meio de transporte desejado (por exemplo, carro, transporte público, bicicleta etc.).  
-  O aplicativo solicita que o usuário escolha um serviço de mobilidade urbana (por exemplo, Waze, Moovit etc.).  
+  O software solicita que o usuário escolha um serviço de mobilidade urbana (por exemplo, Waze, Moovit etc.).  
   O usuário seleciona o serviço de mobilidade urbana.  
-  O aplicativo calcula a rota e estima o tempo necessário para chegar à reunião usando o serviço de mobilidade urbana selecionado.  
-  O aplicativo calcula o horário de saída com base no tempo estimado de viagem e no horário da reunião. 
-  O  aplicativo configura o despertador (se necessário) para avisar o usuário sobre o horário de saída. 
-  O aplicativo informa ao usuário o horário de saída e a rota para a reunião. 
+  O software calcula a rota e estima o tempo necessário para chegar à reunião usando o serviço de mobilidade urbana selecionado.  
+  O software calcula o horário de saída com base no tempo estimado de viagem e no horário da reunião. 
+  O software configura o despertador (se necessário) para avisar o usuário sobre o horário de saída. 
+  O software informa ao usuário o horário de saída e a rota para a reunião. 
   O usuário confirma as informações e finaliza o planejamento da viagem.    
 
   ---
