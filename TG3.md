@@ -1,5 +1,9 @@
 -
+Diagrama de Classe :   
+
 ![image](https://github.com/oguip/eng-software/assets/26818066/be3b4203-34c3-413b-a0e3-7df4e2e3077f)
+
+-
 
 Especificação de caso de uso:  
 Caso de uso: Planejar viagem para a reunião agendada 1 hora mais cedo do horário normal de entrada no trabalho
@@ -36,3 +40,8 @@ Pós-condições:
 A viagem para a reunião foi planejada.  
 O horário de saída foi calculado e informado ao usuário.  
 O despertador foi configurado (se necessário) para alertar o usuário sobre o horário de saída.  
+
+-
+Diagrama de sequência:
+
+![image](https://github.com/oguip/eng-software/assets/83314109/d2fef3d0-560e-42ed-b8b1-ccd49b530647)
