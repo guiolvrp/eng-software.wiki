@@ -16,9 +16,7 @@
 ## Especificação de Caso de Uso:  
 **Caso de uso:** Planejar viagem para a reunião agendada 1 hora mais cedo do horário normal de entrada no trabalho.
 
-| Atores  |
-| ------- |
-| Usuário |
+**Atores**: Usuário
 
 ### Pré-condições
 - _O usuário deve ter uma reunião agendada 1 hora mais cedo do que seu horário normal de entrada no trabalho._
