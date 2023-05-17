@@ -1,3 +1,13 @@
+### Participantes do Grupo
+
+| Nome                         | TIA      |
+| ---------------------------- | -------- |
+| Gabriel Vicentin Negro       | 32137095 |
+| Guilherme Oliveira Pereira   | 32165366 |
+| Luiz Gabriel Profirio Mendes | 42082293 |
+
+---
+
 ## Diagrama de Classe: 
 ![Diagrama de Classe](https://github.com/oguip/eng-software/assets/26818066/be3b4203-34c3-413b-a0e3-7df4e2e3077f)
 
